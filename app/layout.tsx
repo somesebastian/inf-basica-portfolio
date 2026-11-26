@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Portafolio | Informática Básica',
-  description: 'Portafolio académico de Yuriell Marín y Sebastián Piñango sobre informática marina y tecnología sonar.',
+  title: 'Portafolio Académico | Informática Básica',
+  description: 'Portafolio académico de Yuriell Marín y Sebastián Piñango: informática marina, tecnología sonar y navegación segura.',
   generator: 'v0.app',
   icons: {
     icon: [
