@@ -81,7 +81,7 @@ export default function Page() {
 
       <section className="editorial-section" id="bienvenida">
         <SectionHeading number="" eyebrow="PRESENTACIÓN" title="Bienvenida" />
-        <div className="document-body welcome-copy"><p className="welcome-lead">Bienvenido a este portafolio digital.</p><p>Este espacio ha sido diseñado como una recopilación estructurada de los temas o conocimientos, así como investigaciones y experiencias prácticas adquiridas durante el desarrollo de este semestre de la asignatura Informática Básica. A través de las siguientes secciones, exploraremos cómo la tecnología especializada y los sistemas digitales se integran de manera fundamental en el ámbito marítimo, para garantizar operaciones seguras, precisas y eficientes.</p></div>
+        <div className="document-body welcome-copy"><p className="welcome-lead">Bienvenido a este portafolio digital.</p><p>Este espacio ha sido diseñado como una recopilación estructurada de los temas, así como investigaciones y experiencias prácticas adquiridas durante el desarrollo de este semestre de la asignatura Informática Básica. A través de las siguientes secciones, exploraremos cómo la tecnología especializada y los sistemas digitales se integran de manera fundamental en el ámbito marítimo, para garantizar operaciones seguras, precisas y eficientes.</p></div>
       </section>
 
       <section className="editorial-section toc-section" id="indice">
