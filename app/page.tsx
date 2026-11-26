@@ -68,7 +68,7 @@ export default function Page() {
     <main className="page-shell">
       <header className="cover" id="portada">
         <div className="eyebrow"><span className="eyebrow-line" />PROYECTO ACADÉMICO <span className="dot">•</span> INFORMÁTICA BÁSICA</div>
-        <p className="cover-kicker">BITÁCORA DE INVESTIGACIÓN <span>2024 — 2025</span></p>
+        <p className="cover-kicker">BITÁCORA DE INVESTIGACIÓN <span>2025 — 2026</span></p>
         <h1>PORTA<span>FOLIO</span></h1>
         <div className="cover-rule"><span /></div>
         <p className="course">Informática Básica <span>—</span> Prof. José Gregorio López</p>
@@ -76,12 +76,12 @@ export default function Page() {
           <p className="byline-label">ELABORADO POR</p>
           <div className="authors"><div><strong>Yuriell Marín</strong><span>C.I. 32.643.921</span></div><div><strong>Sebastián Piñango</strong><span>C.I. 32.677.806</span></div></div>
         </div>
-        <div className="cover-bottom"><span>INVESTIGACIÓN · NAVEGACIÓN · TECNOLOGÍA</span><span>01 / 02</span></div>
+        <div className="cover-bottom"></div>
       </header>
 
       <section className="editorial-section" id="bienvenida">
         <SectionHeading number="" eyebrow="PRESENTACIÓN" title="Bienvenida" />
-        <div className="document-body welcome-copy"><p className="welcome-lead">Bienvenido a este portafolio digital.</p><p>Este espacio ha sido diseñado como una recopilación estructurada de los temas o conocimientos, así como investigaciones y experiencias prácticas adquiridas durante el desarrollo de este semestre de la asignatura Informática Básica. A través de las siguientes páginas, exploraremos cómo la tecnología especializada y los sistemas digitales se integran de manera fundamental en el ámbito marítimo, para garantizar operaciones seguras, precisas y eficientes.</p></div>
+        <div className="document-body welcome-copy"><p className="welcome-lead">Bienvenido a este portafolio digital.</p><p>Este espacio ha sido diseñado como una recopilación estructurada de los temas o conocimientos, así como investigaciones y experiencias prácticas adquiridas durante el desarrollo de este semestre de la asignatura Informática Básica. A través de las siguientes secciones, exploraremos cómo la tecnología especializada y los sistemas digitales se integran de manera fundamental en el ámbito marítimo, para garantizar operaciones seguras, precisas y eficientes.</p></div>
       </section>
 
       <section className="editorial-section toc-section" id="indice">
@@ -91,8 +91,8 @@ export default function Page() {
           <li><a href="#bienvenida"><span>-</span><strong>Bienvenida</strong><span className="toc-arrow">↗</span></a></li>
           <li><a href="#indice"><span>-</span><strong>Índice</strong><span className="toc-arrow">↗</span></a></li>
           <li><a href="#introduccion"><span>-</span><strong>Introducción</strong><span className="toc-arrow">↗</span></a></li>
-          <li><a className="toc-chapter" href="#informatica-marina"><span>01</span><span><strong>Informática Marina</strong><em>La tecnología crítica que impulsa la navegación segura</em><small>Infografía · Síntesis Técnica · Metodología · Reflexión</small></span><span className="toc-arrow">↗</span></a></li>
-          <li><a className="toc-chapter" href="#el-sonar"><span>02</span><span><strong>El Sonar</strong><em>Acústica submarina y ecolocalización</em><small>Infografías · Síntesis Técnica · Metodología · Análisis · Reflexión Personal</small></span><span className="toc-arrow">↗</span></a></li>
+          <li><a className="toc-chapter" href="#informatica-marina"><span>01</span><span><strong>Informática Marina</strong></span><span className="toc-arrow">↗</span></a></li>
+          <li><a className="toc-chapter" href="#el-sonar"><span>02</span><span><strong>El Sonar</strong></span><span className="toc-arrow">↗</span></a></li>
           <li><a href="#conclusión"><span>03</span><strong>Conclusión</strong><span className="toc-arrow">↗</span></a></li>
           <li><a href="#despedida"><span>04</span><strong>Despedida</strong><span className="toc-arrow">↗</span></a></li>
         </ol>
