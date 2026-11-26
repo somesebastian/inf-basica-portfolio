@@ -15,8 +15,7 @@ const figures = {
 
 const navigation = [
   ['Portada', '#portada'], ['Bienvenida', '#bienvenida'], ['Índice', '#indice'],
-  ['Introducción', '#introduccion'], ['01. Informática Marina', '#informatica-marina'],
-  ['02. El Sonar', '#el-sonar'], ['Conclusión', '#conclusión'], ['Despedida', '#despedida'],
+  ['Conclusión', '#conclusión'],
 ]
 
 function FigureGallery({ images, chapter }: { images: typeof figures.marina; chapter: string }) {
@@ -81,18 +80,17 @@ export default function Page() {
       </header>
 
       <section className="editorial-section" id="bienvenida">
-        <SectionHeading number="00" eyebrow="PRESENTACIÓN" title="Bienvenida" />
+        <SectionHeading number="" eyebrow="PRESENTACIÓN" title="Bienvenida" />
         <div className="document-body welcome-copy"><p className="welcome-lead">Bienvenido a este portafolio digital.</p><p>Este espacio ha sido diseñado como una recopilación estructurada de los temas o conocimientos, así como investigaciones y experiencias prácticas adquiridas durante el desarrollo de este semestre de la asignatura Informática Básica. A través de las siguientes páginas, exploraremos cómo la tecnología especializada y los sistemas digitales se integran de manera fundamental en el ámbito marítimo, para garantizar operaciones seguras, precisas y eficientes.</p></div>
       </section>
 
       <section className="editorial-section toc-section" id="indice">
-        <SectionHeading number="00" eyebrow="RUTA DE LECTURA" title="Índice" />
+        <SectionHeading number="" eyebrow="RUTA DE LECTURA" title="Índice" />
         <ol className="toc-list">
-          <li><a href="#portada"><span>00</span><strong>Portada</strong><span className="toc-arrow">↗</span></a></li>
-          <li><a href="#bienvenida"><span>00</span><strong>Bienvenida</strong><span className="toc-arrow">↗</span></a></li>
-          <li><a href="#indice"><span>00</span><strong>Índice</strong><span className="toc-arrow">↗</span></a></li>
-          <li><a href="#introduccion"><span>00</span><strong>Introducción</strong><span className="toc-arrow">↗</span></a></li>
-          <li className="toc-group"><span>DESARROLLO DE CONTENIDOS</span></li>
+          <li><a href="#portada"><span>-</span><strong>Portada</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#bienvenida"><span>-</span><strong>Bienvenida</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#indice"><span>-</span><strong>Índice</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#introduccion"><span>-</span><strong>Introducción</strong><span className="toc-arrow">↗</span></a></li>
           <li><a className="toc-chapter" href="#informatica-marina"><span>01</span><span><strong>Informática Marina</strong><em>La tecnología crítica que impulsa la navegación segura</em><small>Infografía · Síntesis Técnica · Metodología · Reflexión</small></span><span className="toc-arrow">↗</span></a></li>
           <li><a className="toc-chapter" href="#el-sonar"><span>02</span><span><strong>El Sonar</strong><em>Acústica submarina y ecolocalización</em><small>Infografías · Síntesis Técnica · Metodología · Análisis · Reflexión Personal</small></span><span className="toc-arrow">↗</span></a></li>
           <li><a href="#conclusión"><span>03</span><strong>Conclusión</strong><span className="toc-arrow">↗</span></a></li>
@@ -101,7 +99,7 @@ export default function Page() {
       </section>
 
       <section className="editorial-section introduction" id="introduccion">
-        <SectionHeading number="00" eyebrow="MARCO GENERAL" title="Introducción" />
+        <SectionHeading number="" eyebrow="MARCO GENERAL" title="Introducción" />
         <div className="document-body editorial-copy"><p>El presente portafolio académico tiene como propósito documentar y analizar la evolución de nuestro aprendizaje en la asignatura de Informática Básica, enfocando el estudio de las tecnologías de la información hacia su aplicación real en el sector marítimo. A lo largo de este recorrido, abordaremos dos pilares tecnológicos indispensables para la navegación moderna: en primer lugar, la Informática Marina, comprendida como el ecosistema de hardware blindado y software especializado que funciona como el «cerebro digital» de una embarcación frente a entornos hostiles y amenazas de ciberseguridad; y en segundo lugar, El Sonar, analizando los principios físicos y matemáticos de la acústica submarina que permiten transformar ondas de ultrasonido en información visual precisa del entorno acuático. Mediante metodologías activas como la investigación documental, el diseño de infografías, el debate y la exposición oral, este trabajo evidencia la transición desde los fundamentos teóricos hasta una comprensión técnica e integral de los sistemas a bordo.</p></div>
       </section>
 
@@ -137,7 +135,7 @@ export default function Page() {
         <SectionHeading number="04" eyebrow="AGRADECIMIENTO" title="Despedida" />
         <div className="farewell-copy"><p className="farewell-lead">¡Muchas gracias por su atención!</p><p>Agradecemos sinceramente que haya tomado parte de su tiempo para recorrer y leer este portafolio digital. Esperamos que la recopilación de estos temas y análisis refleje nuestro compromiso académico.</p><p className="signoff"><strong>Atentamente: Yuriell Marín y Sebastián Piñango.</strong><span>Informática Básica — Prof. José Gregorio López</span></p></div>
       </section>
-      <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Yuriell Marín &amp; Sebastián Piñango</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
+      <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Yuriell Marín y Sebastián Piñango</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
     </main>
   </>
 }
