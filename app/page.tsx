@@ -13,6 +13,11 @@ const figures = {
   ],
 }
 
+const navigation = [
+  ['Portada', '#portada'], ['Bienvenida', '#bienvenida'], ['Índice', '#indice'],
+  ['Conclusión', '#conclusión'],
+]
+
 function FigureGallery({ images, chapter }: { images: typeof figures.marina; chapter: string }) {
   const [active, setActive] = useState<number | null>(null)
   const current = active === null ? null : images[active]
@@ -50,16 +55,20 @@ function TextBlock({ label, children }: { label: string; children: React.ReactNo
   return <div className="text-block"><h3>{label}</h3><p>{children}</p></div>
 }
 
+function SectionHeading({ number, eyebrow, title, subtitle }: { number: string; eyebrow: string; title: string; subtitle?: string }) {
+  return <div className="section-heading"><span className="section-number">{number}</span><div><p className="section-overline">{eyebrow}</p><h2>{title}</h2>{subtitle && <p className="subtitle">{subtitle}</p>}</div></div>
+}
+
 export default function Page() {
   return <>
     <nav className="topbar" aria-label="Navegación principal">
       <a className="wordmark" href="#portada">PORTAFOLIO <span>// INF-BÁSICA</span></a>
-      <div className="nav-links"><a href="#portada">Portada</a><a href="#informatica-marina"><span>01.</span> Informática Marina</a><a href="#el-sonar"><span>02.</span> El Sonar</a></div>
+      <div className="nav-links">{navigation.map(([label, href]) => <a key={href} href={href}>{label}</a>)}</div>
     </nav>
     <main className="page-shell">
       <header className="cover" id="portada">
         <div className="eyebrow"><span className="eyebrow-line" />PROYECTO ACADÉMICO <span className="dot">•</span> INFORMÁTICA BÁSICA</div>
-        <p className="cover-kicker">BITÁCORA DE INVESTIGACIÓN <span>2024 — 2025</span></p>
+        <p className="cover-kicker">BITÁCORA DE INVESTIGACIÓN <span>2025 — 2026</span></p>
         <h1>PORTA<span>FOLIO</span></h1>
         <div className="cover-rule"><span /></div>
         <p className="course">Informática Básica <span>—</span> Prof. José Gregorio López</p>
@@ -67,16 +76,36 @@ export default function Page() {
           <p className="byline-label">ELABORADO POR</p>
           <div className="authors"><div><strong>Yuriell Marín</strong><span>C.I. 32.643.921</span></div><div><strong>Sebastián Piñango</strong><span>C.I. 32.677.806</span></div></div>
         </div>
-        <div className="contents">
-          <div className="contents-title"><span className="mono-index">00</span><span>ÍNDICE DE CONTENIDOS</span></div>
-          <a href="#informatica-marina"><span>01</span><span>Informática Marina</span><span>↗</span></a>
-          <a href="#el-sonar"><span>02</span><span>El Sonar</span><span>↗</span></a>
-        </div>
-        <div className="cover-bottom"><span>INVESTIGACIÓN · NAVEGACIÓN · TECNOLOGÍA</span><span>01 / 02</span></div>
+        <div className="cover-bottom"></div>
       </header>
 
+      <section className="editorial-section" id="bienvenida">
+        <SectionHeading number="" eyebrow="PRESENTACIÓN" title="Bienvenida" />
+        <div className="document-body welcome-copy"><p className="welcome-lead">Bienvenido a este portafolio digital.</p><p>Este espacio ha sido diseñado como una recopilación estructurada de los temas o conocimientos, así como investigaciones y experiencias prácticas adquiridas durante el desarrollo de este semestre de la asignatura Informática Básica. A través de las siguientes secciones, exploraremos cómo la tecnología especializada y los sistemas digitales se integran de manera fundamental en el ámbito marítimo, para garantizar operaciones seguras, precisas y eficientes.</p></div>
+      </section>
+
+      <section className="editorial-section toc-section" id="indice">
+        <SectionHeading number="" eyebrow="RUTA DE LECTURA" title="Índice" />
+        <ol className="toc-list">
+          <li><a href="#portada"><span>-</span><strong>Portada</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#bienvenida"><span>-</span><strong>Bienvenida</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#indice"><span>-</span><strong>Índice</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#introduccion"><span>-</span><strong>Introducción</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a className="toc-chapter" href="#informatica-marina"><span>01</span><span><strong>Informática Marina</strong></span><span className="toc-arrow">↗</span></a></li>
+          <li><a className="toc-chapter" href="#el-sonar"><span>02</span><span><strong>El Sonar</strong></span><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#conclusión"><span>03</span><strong>Conclusión</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#despedida"><span>04</span><strong>Despedida</strong><span className="toc-arrow">↗</span></a></li>
+        </ol>
+      </section>
+
+      <section className="editorial-section introduction" id="introduccion">
+        <SectionHeading number="" eyebrow="MARCO GENERAL" title="Introducción" />
+        <div className="document-body editorial-copy"><p>El presente portafolio académico tiene como propósito documentar y analizar la evolución de nuestro aprendizaje en la asignatura de Informática Básica, enfocando el estudio de las tecnologías de la información hacia su aplicación real en el sector marítimo. A lo largo de este recorrido, abordaremos dos pilares tecnológicos indispensables para la navegación moderna: en primer lugar, la Informática Marina, comprendida como el ecosistema de hardware blindado y software especializado que funciona como el «cerebro digital» de una embarcación frente a entornos hostiles y amenazas de ciberseguridad; y en segundo lugar, El Sonar, analizando los principios físicos y matemáticos de la acústica submarina que permiten transformar ondas de ultrasonido en información visual precisa del entorno acuático. Mediante metodologías activas como la investigación documental, el diseño de infografías, el debate y la exposición oral, este trabajo evidencia la transición desde los fundamentos teóricos hasta una comprensión técnica e integral de los sistemas a bordo.</p></div>
+      </section>
+
+      <div className="development-divider"><span>DESARROLLO DE CONTENIDOS</span><i /></div>
       <article className="chapter" id="informatica-marina">
-        <div className="section-heading"><span className="section-number">01</span><div><p className="section-overline">CAPÍTULO UNO <span>·</span> SISTEMAS NAVALES</p><h2>Informática Marina</h2><p className="subtitle">La tecnología crítica que impulsa la navegación segura</p></div></div>
+        <SectionHeading number="01" eyebrow="CAPÍTULO UNO · SISTEMAS NAVALES" title="Informática Marina" subtitle="La tecnología crítica que impulsa la navegación segura" />
         <FigureGallery images={figures.marina} chapter="1" />
         <div className="document-body">
           <TextBlock label="Resumen">Esta infografía abordó el tema de la Informática Marina, destacando que no se trata de la tecnología convencional que usamos en casa, sino de un conjunto crítico de hardware y software diseñado para soportar las duras condiciones del entorno marítimo (humedad, salinidad y vibraciones) y así garantizar la navegación segura.</TextBlock>
@@ -87,7 +116,7 @@ export default function Page() {
       </article>
 
       <article className="chapter" id="el-sonar">
-        <div className="section-heading"><span className="section-number">02</span><div><p className="section-overline">CAPÍTULO DOS <span>·</span> ACÚSTICA SUBMARINA</p><h2>El Sonar</h2><p className="subtitle">El instrumento que escucha lo inaudible para podernos mostrar lo que no vemos</p></div></div>
+        <SectionHeading number="02" eyebrow="CAPÍTULO DOS · ACÚSTICA SUBMARINA" title="El Sonar" subtitle="El instrumento que escucha lo inaudible para podernos mostrar lo que no vemos" />
         <FigureGallery images={figures.sonar} chapter="2" />
         <div className="document-body">
           <TextBlock label="Síntesis técnica">El trabajo analizó el funcionamiento del sonar y la ecolocalización subacuática, detallando desde el comportamiento físico de las ondas de ultrasonido en el agua hasta el ciclo de emisión, rebote y el procesamiento de señales mediante conversión analógica-digital. Asimismo, abordó las fórmulas matemáticas para calcular la distancia real, los componentes principales como el transductor y el display, y la visualización final de la profundidad, la velocidad y la temperatura del entorno acuático.</TextBlock>
@@ -96,7 +125,17 @@ export default function Page() {
           <aside className="reflection"><span className="reflection-mark">“</span><div><h3>Reflexión personal</h3><p>La reflexión personal destaca que analizar y exponer esta tecnología permitió dimensionar cómo un pulso de sonido se transforma en una representación visual precisa para interpretar el entorno acuático invisible. Además, esta experiencia fortaleció las capacidades de análisis técnico, la oratoria frente al público y la habilidad para transmitir información compleja de manera lógica y comprensible.</p></div></aside>
         </div>
       </article>
-      <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Yuriell Marín &amp; Sebastián Piñango</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
+
+      <section className="editorial-section conclusion" id="conclusión">
+        <SectionHeading number="03" eyebrow="CIERRE ACADÉMICO" title="Conclusión" />
+        <div className="document-body editorial-copy"><p>El desarrollo de las actividades recopiladas en este portafolio permitió trascender la visión de la informática convencional para comprender la magnitud y criticidad de los sistemas tecnológicos que operan en el medio marítimo. Tanto el estudio de la arquitectura de hardware y software en la Informática Marina como el análisis del procesamiento de señales en El Sonar demostraron que la seguridad y eficiencia en la navegación dependen directamente de la precisión, estabilidad e integración de estas herramientas. Asimismo, la combinación de metodologías como la defensa, la síntesis visual y la exposición oral fortaleció significativamente nuestras competencias de análisis técnico, comunicación efectiva y pensamiento crítico, consolidando bases sólidas para nuestra formación profesional.</p></div>
+      </section>
+
+      <section className="editorial-section farewell" id="despedida">
+        <SectionHeading number="04" eyebrow="AGRADECIMIENTO" title="Despedida" />
+        <div className="farewell-copy"><p className="farewell-lead">¡Muchas gracias por su atención!</p><p>Agradecemos sinceramente que haya tomado parte de su tiempo para recorrer y leer este portafolio digital. Esperamos que la recopilación de estos temas y análisis refleje nuestro compromiso académico.</p><p className="signoff"><strong>Atentamente: Yuriell Marín y Sebastián Piñango.</strong><span>Informática Básica — Prof. José Gregorio López</span></p></div>
+      </section>
+      <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Yuriell Marín y Sebastián Piñango</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
     </main>
   </>
 }
