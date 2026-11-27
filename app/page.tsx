@@ -8,8 +8,7 @@ const figures = {
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/cadets-5ll3HSmaoBltaPaUgtyzU0e0nMGvSl.png', alt: 'Cadetes en una sala de simulación naval con controles y pantallas de navegación', caption: 'Simulación · tecnología aplicada a bordo' },
   ],
   sonar: [
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/sonar1-5J02HlbA6k8vWkrYELnM9MLIujswgQ.png', alt: 'Lámina didáctica que explica la definición del sonar y el ciclo de medición', caption: 'Infografía · ecolocalización y medición' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/sonar2-y7UAfC2zgflH6tQuLfnkMzrPtfLnIi.png', alt: 'Lámina didáctica sobre procesamiento de señales y visualización de sonar', caption: 'Infografía · procesamiento y visualización' },
+    { src: '/a4cb8493-replacement-image-1.jpg', alt: 'Lámina didáctica que explica la definición del sonar y el ciclo de medición', caption: 'Infografía · ecolocalización y medición' },
   ],
 }
 
@@ -34,13 +33,13 @@ function FigureGallery({ images, chapter }: { images: typeof figures.marina; cha
   }, [current])
 
   return <>
-    <div className="figure-grid">
+    <div className={`figure-grid${chapter === '2' ? ' figure-grid-centered' : ''}`}>
       {images.map((image, index) => <figure className="figure" key={image.src}>
         <button className="figure-open" type="button" onClick={() => setActive(index)} aria-label={`Ampliar figura ${chapter}.${index + 1}: ${image.alt}`}>
           <img src={image.src} alt={image.alt} loading="lazy" />
           <span className="zoom-hint" aria-hidden="true">Ampliar ↗</span>
         </button>
-        <figcaption><span>Figura {chapter}.{index + 1}</span><span>{image.caption}</span></figcaption>
+        <figcaption><span>Figura {chapter === '2' ? chapter : `${chapter}.${index + 1}`}</span><span>{image.caption}</span></figcaption>
       </figure>)}
     </div>
     {current && <div className="lightbox" role="dialog" aria-modal="true" aria-label={`Figura ampliada: ${current.alt}`} onClick={() => setActive(null)}>
@@ -68,7 +67,7 @@ export default function Page() {
     <main className="page-shell">
       <header className="cover" id="portada">
         <div className="eyebrow"><span className="eyebrow-line" />PROYECTO ACADÉMICO <span className="dot">•</span> INFORMÁTICA BÁSICA</div>
-        <p className="cover-kicker">BITÁCORA DE INVESTIGACIÓN <span>2025 — 2026</span></p>
+        <p className="cover-kicker">BITÁCORA DE INVESTIGACIÓN <span>2026</span></p>
         <h1>PORTA<span>FOLIO</span></h1>
         <div className="cover-rule"><span /></div>
         <p className="course">Informática Básica <span>—</span> Prof. José Gregorio López</p>
