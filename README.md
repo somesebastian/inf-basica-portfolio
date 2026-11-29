@@ -38,6 +38,7 @@ El portafolio está diseñado siguiendo la estética de una monografía o artíc
 * **Tipografía Editorial:** Combinación de fuentes *serif* para títulos académicos, *sans-serif* para lectura fluida de párrafos y *monospace* para índices y etiquetas técnicas.
 * **Navegación Fija (*Sticky Header*):** Barra superior con desplazamiento suave (*smooth scroll*) hacia todas las secciones del documento.
 * **Galería Interactiva (*Lightbox*):** Visor modal que permite ampliar las infografías y diagramas técnicos para inspeccionar sus detalles con claridad.
+* **Código Abierto:** Proyecto realizado bajo la filosofía del código abierto para su estudio y reproducción con fines académicos.
 
 ---
 
