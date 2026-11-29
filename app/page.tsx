@@ -118,6 +118,7 @@ export default function Page() {
       <article className="chapter" id="el-sonar">
         <SectionHeading number="02" eyebrow="CAPÍTULO DOS · ACÚSTICA SUBMARINA" title="El Sonar" subtitle="El instrumento que escucha lo inaudible para podernos mostrar lo que no vemos" />
         <FigureGallery images={figures.sonar} chapter="2" />
+        <a className="sonar-download" href="/el_sonar.pdf" download="el_sonar.pdf">Descargar documento <span aria-hidden="true">↓</span></a>
         <div className="document-body">
           <TextBlock label="Síntesis técnica">El trabajo analizó el funcionamiento del sonar y la ecolocalización subacuática, detallando desde el comportamiento físico de las ondas de ultrasonido en el agua hasta el ciclo de emisión, rebote y el procesamiento de señales mediante conversión analógica-digital. Asimismo, abordó las fórmulas matemáticas para calcular la distancia real, los componentes principales como el transductor y el display, y la visualización final de la profundidad, la velocidad y la temperatura del entorno acuático.</TextBlock>
           <TextBlock label="Metodología">El proceso de aprendizaje se estructuró mediante la investigación escrita y la exposición oral, métodos que permitieron ordenar secuencialmente los conceptos teóricos y pasarlos a un plano dinámico a través de la interacción con los compañeros con una profunda explicación.</TextBlock>
