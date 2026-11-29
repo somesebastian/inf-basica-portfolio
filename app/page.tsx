@@ -73,7 +73,10 @@ export default function Page() {
         <p className="course">Informática Básica <span>—</span> Prof. José Gregorio López</p>
         <div className="byline">
           <p className="byline-label">ELABORADO POR</p>
-          <div className="authors"><div><strong>Yuriell Marín</strong><span>C.I. 32.643.921</span></div><div><strong>Sebastián Piñango</strong><span>C.I. 32.677.806</span></div></div>
+          <div className="authors">
+            <div><strong>Sebastián Piñango</strong><span>C.I. 32.677.806</span></div>
+            <div><strong>Yuriell Marín</strong><span>C.I. 32.643.921</span></div>
+          </div>
         </div>
         <div className="cover-bottom"></div>
       </header>
@@ -147,9 +150,9 @@ export default function Page() {
 
       <section className="editorial-section farewell" id="despedida">
         <SectionHeading number="05" eyebrow="AGRADECIMIENTO" title="Despedida" />
-        <div className="farewell-copy"><p className="farewell-lead">¡Muchas gracias por su atención!</p><p>Agradecemos sinceramente que haya tomado parte de su tiempo para recorrer y leer este portafolio digital. Esperamos que la recopilación de estos temas y análisis refleje nuestro compromiso académico.</p><p className="signoff"><strong>Atentamente: Yuriell Marín y Sebastián Piñango.</strong><span>Informática Básica — Prof. José Gregorio López</span></p></div>
+        <div className="farewell-copy"><p className="farewell-lead">¡Muchas gracias por su atención!</p><p>Agradecemos sinceramente que haya tomado parte de su tiempo para recorrer y leer este portafolio digital. Esperamos que la recopilación de estos temas y análisis refleje nuestro compromiso académico.</p><p className="signoff"><strong>Atentamente: Sebastián Piñango y Yuriell Marín.</strong><span>Informática Básica — Prof. José Gregorio López</span></p></div>
       </section>
-      <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Yuriell Marín y Sebastián Piñango</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
+      <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Sebastián Piñango y Yuriell Marín</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
     </main>
   </>
 }
