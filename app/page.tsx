@@ -14,7 +14,7 @@ const figures = {
 
 const navigation = [
   ['Portada', '#portada'], ['Bienvenida', '#bienvenida'], ['Índice', '#indice'],
-  ['Conclusión', '#conclusión'],
+  ['Conclusión', '#conclusión'], ['Referencias', '#referencias'],
 ]
 
 function FigureGallery({ images, chapter }: { images: typeof figures.marina; chapter: string }) {
@@ -93,7 +93,8 @@ export default function Page() {
           <li><a className="toc-chapter" href="#informatica-marina"><span>01</span><span><strong>Informática Marina</strong></span><span className="toc-arrow">↗</span></a></li>
           <li><a className="toc-chapter" href="#el-sonar"><span>02</span><span><strong>El Sonar</strong></span><span className="toc-arrow">↗</span></a></li>
           <li><a href="#conclusión"><span>03</span><strong>Conclusión</strong><span className="toc-arrow">↗</span></a></li>
-          <li><a href="#despedida"><span>04</span><strong>Despedida</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#referencias"><span>04</span><strong>Referencias Bibliográficas</strong><span className="toc-arrow">↗</span></a></li>
+          <li><a href="#despedida"><span>05</span><strong>Despedida</strong><span className="toc-arrow">↗</span></a></li>
         </ol>
       </section>
 
@@ -130,8 +131,22 @@ export default function Page() {
         <div className="document-body editorial-copy"><p>El desarrollo de las actividades recopiladas en este portafolio permitió trascender la visión de la informática convencional para comprender la magnitud y criticidad de los sistemas tecnológicos que operan en el medio marítimo. Tanto el estudio de la arquitectura de hardware y software en la Informática Marina como el análisis del procesamiento de señales en El Sonar demostraron que la seguridad y eficiencia en la navegación dependen directamente de la precisión, estabilidad e integración de estas herramientas. Asimismo, la combinación de metodologías como la defensa, la síntesis visual y la exposición oral fortaleció significativamente nuestras competencias de análisis técnico, comunicación efectiva y pensamiento crítico, consolidando bases sólidas para nuestra formación profesional.</p></div>
       </section>
 
+      <section className="editorial-section references" id="referencias">
+        <SectionHeading number="04" eyebrow="FUENTES CONSULTADAS" title="Referencias Bibliográficas" />
+        <div className="bibliography-list" aria-label="Referencias bibliográficas">
+          <p className="bibliography-entry pl-6 -indent-6">Circuito Eléctrico. (s. f.). <em>Esquemas eléctricos básicos: Sensor ultrasónico.</em> Recuperado el 24 de mayo de 2026, de <a href="https://circuitoelectrico.com/esquemas-electricosbasicos/sensores/sensor-ultrasonico/" target="_blank" rel="noopener noreferrer">https://circuitoelectrico.com/esquemas-electricosbasicos/sensores/sensor-ultrasonico/</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">Eric Boats Blanes. (s. f.). <em>Características técnicas: ¿Cómo funciona el sonar?</em> Recuperado el 24 de mayo de 2026, de <a href="https://ericboatsblanes.com/blog-caracteristicas-tecnicas/comofunciona-el-sonar/" target="_blank" rel="noopener noreferrer">https://ericboatsblanes.com/blog-caracteristicas-tecnicas/comofunciona-el-sonar/</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">Ingeniería Mecafenix. (s. f.). <em>Convertidor analógico a digital: ¿Qué es y cómo funciona?</em> Recuperado el 24 de mayo de 2026, de <a href="https://www.ingmecafenix.com/electronica/componentes/convertidor-analogico-a-digital/" target="_blank" rel="noopener noreferrer">https://www.ingmecafenix.com/electronica/componentes/convertidor-analogico-a-digital/</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">National Geographic España. (2025, 14 de enero). <em>¿Por qué el sonido viaja más rápido en el agua que en el aire?</em> National Geographic. <a href="https://www.nationalgeographic.com.es/ciencia/porque-sonido-viaja-mas-rapido-agua-que-aire_24324" target="_blank" rel="noopener noreferrer">https://www.nationalgeographic.com.es/ciencia/porque-sonido-viaja-mas-rapido-agua-que-aire_24324</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">National Oceanic and Atmospheric Administration. (2025, abril). <em>Hoja de datos del sonar</em> [Archivo PDF]. National Ocean Service. <a href="https://oceanexplorer.noaa.gov/wpcontent/uploads/2025/04/sonar-fact-sheet-ESP.pdf" target="_blank" rel="noopener noreferrer">https://oceanexplorer.noaa.gov/wpcontent/uploads/2025/04/sonar-fact-sheet-ESP.pdf</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">Neumi. (2025, 23 de noviembre). <em>open_echo</em> [Repositorio de GitHub]. GitHub. <a href="https://github.com/Neumi/open_echo/" target="_blank" rel="noopener noreferrer">https://github.com/Neumi/open_echo/</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">Pronautic. (s. f.). <em>¿Cómo funciona el sonar?</em> Recuperado el 24 de mayo de 2026, de <a href="https://pronautictc.com/como-funciona-el-sonar/" target="_blank" rel="noopener noreferrer">https://pronautictc.com/como-funciona-el-sonar/</a></p>
+          <p className="bibliography-entry pl-6 -indent-6">Real Academia Española. (s. f.). Ecolocalización. En <em>Diccionario de la lengua española</em> (Edición del Tricentenario). Recuperado el 24 de mayo de 2026, de <a href="https://dle.rae.es/ecolocalización" target="_blank" rel="noopener noreferrer">https://dle.rae.es/ecolocalización</a></p>
+        </div>
+      </section>
+
       <section className="editorial-section farewell" id="despedida">
-        <SectionHeading number="04" eyebrow="AGRADECIMIENTO" title="Despedida" />
+        <SectionHeading number="05" eyebrow="AGRADECIMIENTO" title="Despedida" />
         <div className="farewell-copy"><p className="farewell-lead">¡Muchas gracias por su atención!</p><p>Agradecemos sinceramente que haya tomado parte de su tiempo para recorrer y leer este portafolio digital. Esperamos que la recopilación de estos temas y análisis refleje nuestro compromiso académico.</p><p className="signoff"><strong>Atentamente: Yuriell Marín y Sebastián Piñango.</strong><span>Informática Básica — Prof. José Gregorio López</span></p></div>
       </section>
       <footer className="footer"><div className="footer-meta"><span>Informática Básica <i>•</i> Prof. José Gregorio López</span><span>Yuriell Marín y Sebastián Piñango</span></div><a href="#portada">Volver arriba <span>↑</span></a></footer>
